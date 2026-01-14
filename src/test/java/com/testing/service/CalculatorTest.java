@@ -34,3 +34,9 @@ class CalculatorTest {
     }
 }
 
+// Новый тест для проверки сложения с нулём
+@Test
+void testAddZero() {
+    assertEquals(2, calculator.add(2, 0));
+}
+
